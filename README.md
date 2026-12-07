@@ -1,9 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:292e42,100:6CAEDD&height=180&section=header&text=Gabriel%20Rodrigues&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Chefe%20de%20Projetos%20e%20Dev%20%40%20UEMASUL%20%7C%20Full-Stack%20%26%20UI%2FUX&descSize=16&descAlignY=60"/>
-
 <div align="center">
   
   <a href="https://github.com/GabrielRodrz">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6CAEDD&center=true&vCenter=true&width=700&lines=Construindo+sistemas+institucionais+escal%C3%A1veis;Automa%C3%A7%C3%B5es+inteligentes+%26+integra%C3%A7%C3%A3o+de+dados;Interfaces+funcionais+centradas+no+usu%C3%A1rio+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=6CAEDD&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+eu+sou+o+Gabriel+Rodrigues+%F0%9F%91%8B;Chefe+de+Projetos+e+Dev+%40+UEMASUL;Full-Stack+Developer+%26+UI%2FUX+Designer" alt="Typing SVG" />
   </a>
 
   <p>
@@ -80,5 +78,3 @@
   <br/>
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=GabrielRodrz&theme=tokyo-night&hide_border=true&area=true"/>
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6CAEDD,50:292e42,100:1a1b27&height=100&section=footer"/>
