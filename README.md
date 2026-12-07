@@ -44,7 +44,7 @@
 
 ### 🚀 Projetos em Destaque
 
-<table width="100%">
+<table>
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/GabrielRodrz/SulaClass">
@@ -73,13 +73,8 @@
 
 ### 📈 Estatísticas & Atividade
 
-<table width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img width="100%" src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true"/>
-    </td>
-    <td align="center" width="50%">
-      <img width="100%" src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight" alt="Dev Quote" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true&card_width=850"/>
+  <br/>
+  <img width="100%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
+</div>
