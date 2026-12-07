@@ -56,8 +56,9 @@
 ## 📈 Estatísticas no GitHub
 
 <div align="center">
-  <img height="175em" src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true"/>
-  <img height="175em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=GabrielRodrz&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true"/>
+  <br/><br/>
+  <img src="https://github-profile-trophy.vercel.app/?username=GabrielRodrz&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6"/>
 </div>
 
 ---
