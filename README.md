@@ -75,6 +75,4 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true"/>
-  <br/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=GabrielRodrz&theme=tokyo-night&hide_border=true&area=true"/>
 </div>
