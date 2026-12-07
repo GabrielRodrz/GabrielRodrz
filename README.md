@@ -1,70 +1,78 @@
 <div align="center">
-  <h1>👨‍💻 Gabriel Rodrigues</h1>
+  
+  <a href="https://github.com/GabrielRodrz">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=6CAEDD&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+eu+sou+o+Gabriel+Rodrigues+%F0%9F%91%8B;Chefe+de+Projetos+e+Desenvolvimento+%40+UEMASUL;Full-Stack+Developer+%26+UI%2FUX+Designer" alt="Typing SVG" />
+  </a>
+
   <p>
-    <strong>Chefe da Divisão de Projetos e Desenvolvimento (CTI/UEMASUL) • Full-Stack Developer • UI/UX Designer</strong>
+    <a href="mailto:gaberodrz@gmail.com">
+      <img src="https://img.shields.io/badge/Email-gaberodrz%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+    </a>
+    <img src="https://img.shields.io/badge/UEMASUL-CTI%20%7C%20Dev-003545?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-Student-6CAEDD?style=flat-square"/>
   </p>
-  <p>
-    Construindo sistemas institucionais escaláveis, automações inteligentes e interfaces centradas no usuário ✨
-  </p>
+
 </div>
 
 ---
 
-### 🐍 Minhas Contribuições
+### 🐍 Contribuições
 
 ![snake svg](https://github.com/GabrielRodrz/GabrielRodrz/blob/main/dist/github-contribution-grid-snake.svg)
 
 ---
 
-## 🧑‍💻 Sobre mim
+### 🛠️ Tech Stack
 
-- 🏛️ **Atuação Atual:** Chefe da Divisão de Projetos e Desenvolvimento na Coordenação de Tecnologia da Informação (CTI) da **UEMASUL**
-- 🎓 **Formação:** Graduando em **Ciência da Computação** (pesquisa e desenvolvimento em Inteligência Artificial e Tecnologia Educacional)
-- 💻 **Especialidade:** Desenvolvimento Full-Stack (PHP, MariaDB/MySQL, JavaScript, Laravel), integração de sistemas acadêmicos e UI/UX Design
-- ⚙️ **O que eu construo:** Plataformas institucionais, sistemas de gestão universitária, automações web e aplicações educativas
-- 🎯 **Objetivo:** Unir arquitetura de software sólida com design funcional para resolver problemas reais
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,tailwind,mysql,git,figma,vscode,apple&perline=11" />
+</div>
+
+<br/>
+
+<details align="center">
+  <summary><b>⚡ Ver detalhes de atuação & ferramentas extras</b></summary>
+  <br/>
+  🏛️ <b>Liderança & Gestão:</b> Chefia da Divisão de Projetos e Desenvolvimento (CTI/UEMASUL)<br/>
+  🗄️ <b>Back-end & Dados:</b> PHP, Laravel, MariaDB, MySQL, Google Apps Script, Automações Headless<br/>
+  🎨 <b>Front-end & Design:</b> JavaScript, Tailwind CSS, UI/UX Design, Prototipação
+</details>
 
 ---
 
-## 🛠️ Stack & Ferramentas
+### 🚀 Projetos em Destaque
 
 <div align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/GabrielRodrz/SulaClass">
+          <b>🎓 SulaClass</b>
+        </a>
+        <br/>
+        <sub>Plataforma institucional de salas virtuais da UEMASUL com automação RNP e integração acadêmica.</sub>
+        <br/><br/>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://github.com/GabrielRodrz/Restaurante-Universit-rio-UEMASUL">
+          <b>🍽️ RU - UEMASUL</b>
+        </a>
+        <br/>
+        <sub>Sistema web completo para gestão e controle operacional do Restaurante Universitário.</sub>
+        <br/><br/>
+        <img src="https://img.shields.io/badge/Full--Stack-0969DA?style=flat-square"/>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
 
-## 🚀 Projetos em Destaque
-
-- 🎓 **[SulaClass](https://github.com/GabrielRodrz/SulaClass)** — Plataforma institucional de salas de aula virtuais da UEMASUL com integração de bancos de dados acadêmicos e criação automatizada de salas via ConferênciaWeb (RNP).
-- 🍽️ **[Restaurante Universitário (RU - UEMASUL)](https://github.com/GabrielRodrz/Restaurante-Universit-rio-UEMASUL)** — Sistema web completo para gestão e operação do Restaurante Universitário.
-- 🎮 **Jogos Educacionais & IA** — Desenvolvimento de aplicações interativas voltadas ao ensino de Química e oficinas de Inteligência Artificial na educação básica.
-- ⚡ **Automações & Sistemas Web** — Scripts headless, integrações com Google Workspace/Apps Script e dashboards administrativos.
-
----
-
-## 📈 Estatísticas no GitHub
+### 📈 Atividade
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true"/>
-</div>
-
----
-
-## 📫 Contato
-
-<div align="center">
-  <a href="mailto:gaberodrz@gmail.com">
-    <img src="https://img.shields.io/badge/Email-gaberodrz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
 </div>
