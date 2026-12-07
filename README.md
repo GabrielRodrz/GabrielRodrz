@@ -1,7 +1,7 @@
 <div align="center">
   
   <a href="https://github.com/GabrielRodrz">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=6CAEDD&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+eu+sou+o+Gabriel+Rodrigues+%F0%9F%91%8B;Chefe+de+Projetos+e+Dev+%40+UEMASUL;Full-Stack+Developer+%26+UI%2FUX+Designer" alt="Typing SVG" />
+    <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=6CAEDD&center=true&vCenter=true&width=850&lines=Ol%C3%A1%2C+eu+sou+o+Gabriel+Rodrigues+%F0%9F%91%8B;Chefe+de+Projetos+e+Dev+%40+UEMASUL;Full-Stack+Developer+%26+UI%2FUX+Designer" alt="Typing SVG" />
   </a>
 
   <p>
@@ -18,7 +18,9 @@
 
 ### 🐍 Contribuições
 
-![snake svg](https://github.com/GabrielRodrz/GabrielRodrz/blob/main/dist/github-contribution-grid-snake.svg)
+<div align="center">
+  <img width="100%" src="https://github.com/GabrielRodrz/GabrielRodrz/blob/main/dist/github-contribution-grid-snake.svg" alt="snake svg"/>
+</div>
 
 ---
 
@@ -42,39 +44,42 @@
 
 ### 🚀 Projetos em Destaque
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/GabrielRodrz/SulaClass">
-          <b>🎓 SulaClass</b>
-        </a>
-        <br/>
-        <sub>Plataforma institucional de salas virtuais da UEMASUL com automação RNP e integração acadêmica.</sub>
-        <br/><br/>
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/GabrielRodrz/Restaurante-Universit-rio-UEMASUL">
-          <b>🍽️ RU - UEMASUL</b>
-        </a>
-        <br/>
-        <sub>Sistema web completo para gestão e controle operacional do Restaurante Universitário.</sub>
-        <br/><br/>
-        <img src="https://img.shields.io/badge/Full--Stack-0969DA?style=flat-square"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      </td>
-    </tr>
-  </table>
-</div>
+<table width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/GabrielRodrz/SulaClass">
+        <b>🎓 SulaClass</b>
+      </a>
+      <br/>
+      <sub>Plataforma institucional de salas virtuais da UEMASUL com automação RNP e integração acadêmica.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/GabrielRodrz/Restaurante-Universit-rio-UEMASUL">
+        <b>🍽️ RU - UEMASUL</b>
+      </a>
+      <br/>
+      <sub>Sistema web completo para gestão e controle operacional do Restaurante Universitário.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Full--Stack-0969DA?style=flat-square"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 📈 Estatísticas & Atividade
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true"/>
-  <br/><br/>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
-</div>
+<table width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <img width="100%" src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true"/>
+    </td>
+    <td align="center" width="50%">
+      <img width="100%" src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight" alt="Dev Quote" />
+    </td>
+  </tr>
+</table>
