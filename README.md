@@ -71,8 +71,21 @@
 
 ---
 
-### 📈 Atividade & Streak
+### 📌 Em Foco & Estatísticas
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true"/>
+  <table>
+    <tr>
+      <td width="45%" valign="middle">
+        <b>🔭 Atualmente:</b><br/><br/>
+        • 🏛️ Liderando projetos de software na <b>UEMASUL</b><br/>
+        • 🎓 Graduando em <b>Ciência da Computação</b><br/>
+        • 🤖 Pesquisa em <b>IA & Educação</b><br/>
+        • ⚡ Automações & sistemas web escaláveis
+      </td>
+      <td width="55%" align="center" valign="middle">
+        <img src="https://streak-stats.demolab.com?user=GabrielRodrz&theme=tokyonight&hide_border=true"/>
+      </td>
+    </tr>
+  </table>
 </div>
