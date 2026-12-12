@@ -102,5 +102,5 @@
   <br/>
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3o3YUNQUE00T0hmUkxTSDYmZXA9djFfaW50ZXJuYWxfZ2lmX2J5X2lkJmN0PXM/3o7aCTPPm4OHfRLSH6/giphy.gif" width="35" alt="Coin Block Footer" />
   <br/>
-  <sub><i>THANK YOU MARIO! YOUR CODE IS IN ANOTHER CASTLE</i> • Feito com código e café ☕</sub>
+  <sub><i>By Gabriel Rodrigues</i> • Feito com código e café ☕</sub>
 </div>
